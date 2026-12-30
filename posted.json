@@ -168,7 +168,6 @@
   "https://ru.wikipedia.org/wiki/Глобальная_система_Социально_Экономических_отношений": "2026-10-25T13:31:15.695919+00:00",
   "https://ru.wikipedia.org/wiki/Декларирование_доходов_и_имущества_публичных_должностных_лиц": "2026-11-15T10:18:15.568904+00:00",
   "https://ru.wikipedia.org/wiki/Джии_мани_банк": "2026-12-11T21:40:03.041732+00:00",
-  "https://ru.wikipedia.org/wiki/Дорожное_строительство": "2026-10-01T01:45:46.651041+00:00",
   "https://ru.wikipedia.org/wiki/Дорожное_шоу": "2026-11-19T14:04:18.261425+00:00",
   "https://ru.wikipedia.org/wiki/Единый_стандарт_отчётности": "2026-12-15T08:14:01.100257+00:00",
   "https://ru.wikipedia.org/wiki/Заём_Свободы": "2026-10-19T16:07:33.660454+00:00",
@@ -281,6 +280,7 @@
   "https://vedomosti.ru/business/news/2026/12/23/1423386-remont-dorog": "2026-12-23T17:53:10.610166+00:00",
   "https://vedomosti.ru/business/news/2026/12/28/1424492-viruchka-kliniki": "2026-12-28T10:46:35.156060+00:00",
   "https://vedomosti.ru/business/news/2026/12/29/1424807-stoimost-il-114-300": "2026-12-29T13:37:59.387118+00:00",
+  "https://vedomosti.ru/business/news/2026/12/29/1425004-pravitelstvo-prodlilo-razreshenie": "2026-12-30T03:16:24.519843+00:00",
   "https://vedomosti.ru/economics/news/2026/10/01/1233345-eksport-stali": "2026-10-01T09:46:46.698306+00:00",
   "https://vedomosti.ru/economics/news/2026/10/01/1233432-husnullin-kabmin-mozhet": "2026-10-02T02:19:05.991104+00:00",
   "https://vedomosti.ru/economics/news/2026/10/01/1233482-finansovoe-sostoyanie-rossii": "2026-10-02T02:05:30.150256+00:00",
@@ -742,6 +742,8 @@
   "https://vedomosti.ru/investments/news/2026/12/28/1424414-aktsii-fix-price": "2026-12-28T11:01:11.604869+00:00",
   "https://vedomosti.ru/investments/news/2026/12/28/1424435-visokaya-stavka": "2026-12-28T10:56:18.097869+00:00",
   "https://vedomosti.ru/investments/news/2026/12/28/1424481-tsena-aktsii-lukoila": "2026-12-28T10:50:27.526260+00:00",
+  "https://vedomosti.ru/investments/news/2026/12/29/1424979-planiruet-privlech": "2026-12-30T03:26:14.983666+00:00",
+  "https://vedomosti.ru/investments/news/2026/12/29/1424992-vopros-o-delistinge": "2026-12-30T03:21:09.433903+00:00",
   "https://vedomosti.ru/lifestyle/news/2026/11/07/1243424-sbornaya-rossii-pobedila": "2026-11-07T20:38:38.162541+00:00",
   "https://vedomosti.ru/lifestyle/news/2026/11/18/1413009-sbornaya-po-futbolu": "2026-11-18T13:38:41.231019+00:00",
   "https://vedomosti.ru/lifestyle/news/2026/11/22/1414065-skrituyu-pochti": "2026-11-22T18:12:50.360862+00:00",
@@ -888,5 +890,6 @@
   "https://vedomosti.ru/technology/news/2026/12/21/1422468-hakeri-ispolzuyut": "2026-12-21T10:09:14.586599+00:00",
   "https://vedomosti.ru/technology/news/2026/12/22/1422977-mts-otmenila-komissiyu": "2026-12-22T17:55:23.834848+00:00",
   "https://vedomosti.ru/technology/news/2026/12/24/1423507-yandeks-nauchil": "2026-12-24T09:59:21.338467+00:00",
-  "https://vedomosti.ru/technology/news/2026/12/26/1424225-viruchka-rezidentov-skolkovo": "2026-12-26T16:50:26.622856+00:00"
+  "https://vedomosti.ru/technology/news/2026/12/26/1424225-viruchka-rezidentov-skolkovo": "2026-12-26T16:50:26.622856+00:00",
+  "https://vedomosti.ru/technology/news/2026/12/29/1424895-t-bank-zapustil-esim": "2026-12-30T03:30:03.372690+00:00"
 }
