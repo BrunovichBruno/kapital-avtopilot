@@ -172,7 +172,6 @@
   "https://ru.wikipedia.org/wiki/Единый_стандарт_отчётности": "2026-12-15T08:14:01.100257+00:00",
   "https://ru.wikipedia.org/wiki/Заём_Свободы": "2026-10-19T16:07:33.660454+00:00",
   "https://ru.wikipedia.org/wiki/Инвестиционная_политика": "2026-11-14T16:50:41.417403+00:00",
-  "https://ru.wikipedia.org/wiki/Инвестор": "2026-10-02T21:08:45.530308+00:00",
   "https://ru.wikipedia.org/wiki/Информированный_потребитель": "2026-10-04T09:17:05.083860+00:00",
   "https://ru.wikipedia.org/wiki/Исламские_налоги": "2026-12-25T17:28:42.074851+00:00",
   "https://ru.wikipedia.org/wiki/Кольцевая_подпись": "2026-10-19T21:19:50.712103+00:00",
@@ -353,6 +352,7 @@
   "https://vedomosti.ru/economics/news/2026/12/17/1421722-protsentnie-stavki": "2026-12-17T17:10:33.832647+00:00",
   "https://vedomosti.ru/economics/news/2026/12/18/1422088-povishenie-klyuchevoi-stavki": "2026-12-19T22:17:12.382381+00:00",
   "https://vedomosti.ru/economics/news/2026/12/18/1422093-snizheniya-klyuchevoi-stavki": "2026-12-19T22:11:42.417675+00:00",
+  "https://vedomosti.ru/economics/news/2026/12/30/1425098-nalog-na-dohodi": "2027-01-01T00:05:43.910608+00:00",
   "https://vedomosti.ru/economics/news/2026/12/30/1425251-povishenie-stavki": "2026-12-31T10:17:57.329171+00:00",
   "https://vedomosti.ru/economics/news/2026/12/30/1425284-fts-v-byudzhet": "2026-12-31T01:34:44.300492+00:00",
   "https://vedomosti.ru/economics/news/2026/12/30/1425313-usloviya-dlya-snizheniya": "2026-12-30T20:05:02.404100+00:00",
@@ -467,6 +467,7 @@
   "https://vedomosti.ru/finance/news/2026/12/29/1424826-obemi-operatsii": "2026-12-29T13:31:59.343863+00:00",
   "https://vedomosti.ru/finance/news/2026/12/29/1424851-nspk-snizit-tarifi": "2026-12-29T13:27:56.962399+00:00",
   "https://vedomosti.ru/finance/news/2026/12/29/1424876-dolya-v-vtb": "2026-12-29T13:21:13.125731+00:00",
+  "https://vedomosti.ru/finance/news/2026/12/30/1425096-kazahstanskii-tenge-stal": "2027-01-01T00:09:46.904366+00:00",
   "https://vedomosti.ru/finance/news/2026/12/30/1425291-kurs-na-prazdniki": "2026-12-31T01:29:03.471812+00:00",
   "https://vedomosti.ru/finance/news/2026/12/30/1425327-v-belorussii-sboi": "2026-12-30T20:00:45.194547+00:00",
   "https://vedomosti.ru/finance/news/2026/12/31/1425443-bank-podarit-slitki": "2026-12-31T18:22:13.923457+00:00",
@@ -731,6 +732,7 @@
   "https://vedomosti.ru/investments/news/2026/12/28/1424481-tsena-aktsii-lukoila": "2026-12-28T10:50:27.526260+00:00",
   "https://vedomosti.ru/investments/news/2026/12/29/1424979-planiruet-privlech": "2026-12-30T03:26:14.983666+00:00",
   "https://vedomosti.ru/investments/news/2026/12/29/1424992-vopros-o-delistinge": "2026-12-30T03:21:09.433903+00:00",
+  "https://vedomosti.ru/investments/news/2026/12/30/1425108-evroplana-dividendi": "2026-12-31T23:59:00.423300+00:00",
   "https://vedomosti.ru/investments/news/2026/12/30/1425111-aktsii-delimobilya": "2026-12-31T18:39:23.557954+00:00",
   "https://vedomosti.ru/investments/news/2026/12/30/1425144-tgk-1-dopemissiyu": "2026-12-31T18:30:37.543429+00:00",
   "https://vedomosti.ru/investments/news/2026/12/30/1425181-aktsii-kering": "2026-12-30T12:51:24.009254+00:00",
@@ -887,5 +889,6 @@
   "https://vedomosti.ru/technology/news/2026/12/24/1423507-yandeks-nauchil": "2026-12-24T09:59:21.338467+00:00",
   "https://vedomosti.ru/technology/news/2026/12/26/1424225-viruchka-rezidentov-skolkovo": "2026-12-26T16:50:26.622856+00:00",
   "https://vedomosti.ru/technology/news/2026/12/29/1424895-t-bank-zapustil-esim": "2026-12-30T03:30:03.372690+00:00",
+  "https://vedomosti.ru/technology/news/2026/12/30/1425069-za-goda": "2027-01-01T00:15:49.350528+00:00",
   "https://vedomosti.ru/technology/news/2026/12/30/1425177-raiffaizenbank-predupredil": "2026-12-30T12:55:35.383594+00:00"
 }
